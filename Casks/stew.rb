@@ -1,6 +1,6 @@
 cask "stew" do
-  version "0.3.3"
-  sha256 "fcc9673326a8c945c36f35032e4649ab8775281ac9fc6e570cc382f0543cb5d0"
+  version "0.3.4"
+  sha256 "78c11d9aa6f713cdbb15d5312545e3e134431240d05353a1b8c39f39ce16bdcd"
 
   url "https://releases.stewcli.com/v#{version}/Stew-#{version}.zip"
   name "Stew"
